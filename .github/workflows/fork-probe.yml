@@ -1,0 +1,8 @@
+name: fork probe
+on: workflow_dispatch
+jobs:
+  fork-macos:
+    runs-on: macos-26
+    timeout-minutes: 5
+    steps:
+      - run: echo fork-macos ok; sw_vers; uname -m
